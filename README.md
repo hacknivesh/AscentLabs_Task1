@@ -1,6 +1,6 @@
 # AeroSip — Smart Self-Cleaning Hydration Landing Page (Level 1 - Task 1)
 
-**Live Demo:** [INSERT YOUR NETLIFY LINK HERE]
+**Live Demo:** https://spectacular-piroshki-04e283.netlify.app
 
 ## Overview
 A high-contrast, dark-mode product landing page built for **AeroSip**, an intelligent self-cleaning UV-C insulated smart bottle designed for developers and deep workers. Built as part of the **Ascent Labs Web Development & Designing Internship**.
