@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AeroSip — Intelligent Self-Cleaning Hydration</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Ambient Background Glows -->
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">
+        <span class="logo-dot"></span>
+        AERO<span>SIP</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#features">Technology</a>
+        <a href="#specs">Specs</a>
+        <a href="#pricing">Editions</a>
+        <a href="#reviews">Reviews</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="#pricing" class="btn btn-sm btn-primary">Pre-Order</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <div class="badge">✨ SERIES 01 • UV-C + TELEMETRY</div>
+        <h1>Hydration, <br><span class="gradient-text">Engineered for Deep Work.</span></h1>
+        <p class="hero-subtitle">
+          AeroSip combines hospital-grade UV-C self-purification, triple-wall vacuum insulation, and a subtle ambient halo ring that reminds you to sip before brain fog hits.
+        </p>
+        <div class="hero-cta">
+          <a href="#pricing" class="btn btn-primary">Reserve AeroSip — ₹3,499</a>
+          <button id="pulseTrigger" class="btn btn-ghost">⚡ Test Halo Ring</button>
+        </div>
+        <div class="hero-metrics">
+          <div class="metric">
+            <strong>99.99%</strong>
+            <span>Bio-Pure UV-C</span>
+          </div>
+          <div class="divider"></div>
+          <div class="metric">
+            <strong>36 Hrs</strong>
+            <span>Ice-Cold Lock</span>
+          </div>
+          <div class="divider"></div>
+          <div class="metric">
+            <strong>30 Days</strong>
+            <span>USB-C Battery</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Custom CSS/SVG Luxury Smart Bottle Mockup -->
+      <div class="hero-visual">
+        <div class="bottle-stage" id="bottleStage">
+          <div class="halo-ring" id="haloRing"></div>
+          <div class="bottle-body">
+            <div class="bottle-cap">
+              <div class="uv-emitter"></div>
+            </div>
+            <div class="led-collar" id="ledCollar"></div>
+            <div class="bottle-shell">
+              <div class="bottle-reflection"></div>
+              <div class="bottle-branding">AEROSIP</div>
+              <div class="telemetry-pill">
+                <span class="status-dot"></span>
+                <span id="hydrationStatus">78% DAILY GOAL • 21°C</span>
+              </div>
+            </div>
+          </div>
+          <div class="floating-card card-top">
+            <span>💧 Smart Sip Alert</span>
+            <small>Next reminder in 22m</small>
+          </div>
+          <div class="floating-card card-bottom">
+            <span>🛡️ UV-C Cycle Active</span>
+            <small>Auto-sanitizes every 2 hrs</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">CORE ARCHITECTURE</span>
+        <h2>Built like aerospace hardware. <br>Designed for your desk.</h2>
+      </div>
+
+      <div class="features-grid">
+        <article class="card feature-card">
+          <div class="icon-box">🧬</div>
+          <h3>Autonomous UV-C Sterilization</h3>
+          <p>A 280nm medical-grade UV-C LED built into the cap activates every 2 hours, neutralizing 99.99% of odor-causing bacteria and bio-film without chemicals.</p>
+        </article>
+
+        <article class="card feature-card">
+          <div class="icon-box">💫</div>
+          <h3>360° Bioluminescent Halo</h3>
+          <p>Zero noisy phone notifications. A gentle cyan pulse wraps around the collar when you've been locked into code or study sessions for over 45 minutes.</p>
+        </article>
+
+        <article class="card feature-card">
+          <div class="icon-box">❄️</div>
+          <h3>Copper-Lined Thermal Core</h3>
+          <p>Aerospace-grade 316L stainless steel with a copper-lined vacuum chamber keeps water ice-cold for 36 hours or piping hot for 18 hours with zero condensation.</p>
+        </article>
+
+        <article class="card feature-card">
+          <div class="icon-box">📊</div>
+          <h3>Precision Intake Telemetry</h3>
+          <p>Ultrasonic cap sensors measure every milliliter you drink—no manual logging required. Syncs seamlessly with Apple Health, Google Fit, and your desktop widget.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Comparison / Specs Strip -->
+  <section id="specs" class="section specs-section">
+    <div class="container">
+      <div class="specs-banner">
+        <div>
+          <span class="eyebrow">WHY AEROSIP</span>
+          <h3>Not just steel. An active hydration system.</h3>
+          <p>Standard insulated bottles trap bacteria within 24 hours. AeroSip stays fresh forever and actively protects your cognitive focus.</p>
+        </div>
+        <div class="spec-pills">
+          <div class="spec-item"><span>Capacity</span><strong>750 ml / 25 oz</strong></div>
+          <div class="spec-item"><span>Waterproof Rating</span><strong>IPX7 Submersible Cap</strong></div>
+          <div class="spec-item"><span>Charging</span><strong>Magnetic USB-C</strong></div>
+          <div class="spec-item"><span>Finish</span><strong>Matte Obsidian Powder Coat</strong></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section id="pricing" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">RESERVE YOUR EDITION</span>
+        <h2>Simple pricing. Free express shipping.</h2>
+      </div>
+
+      <div class="pricing-grid">
+        <!-- Tier 1 -->
+        <div class="card pricing-card">
+          <div class="tier-name">AeroSip Core</div>
+          <div class="price">₹2,499 <span>/ bottle</span></div>
+          <p class="tier-desc">Essential smart hydration tracking with thermal insulation.</p>
+          <ul class="tier-features">
+            <li>✓ 750ml 316L Stainless Steel</li>
+            <li>✓ 360° Smart Reminder Halo</li>
+            <li>✓ Ultrasonic Intake Tracking</li>
+            <li>✓ 30-Day Battery Life</li>
+            <li class="muted">✕ Autonomous UV-C Purification</li>
+          </ul>
+          <a href="#pricing" class="btn btn-outline full-width">Select Core</a>
+        </div>
+
+        <!-- Tier 2 (Featured) -->
+        <div class="card pricing-card featured">
+          <div class="popular-tag">MOST POPULAR</div>
+          <div class="tier-name">AeroSip Pro UV</div>
+          <div class="price">₹3,499 <span>/ bottle</span></div>
+          <p class="tier-desc">Full UV-C self-cleaning sterilization + desktop telemetry sync.</p>
+          <ul class="tier-features">
+            <li>✓ Everything in AeroSip Core</li>
+            <li>✓ 280nm UV-C Self-Cleaning Cap</li>
+            <li>✓ Adventure Mode Deep Purify</li>
+            <li>✓ Custom Laser Name Engraving</li>
+            <li>✓ 2-Year Zero-Questions Warranty</li>
+          </ul>
+          <a href="#pricing" class="btn btn-primary full-width">Pre-Order Pro UV</a>
+        </div>
+
+        <!-- Tier 3 -->
+        <div class="card pricing-card">
+          <div class="tier-name">Studio Duo Pack</div>
+          <div class="price">₹6,199 <span>/ 2 bottles</span></div>
+          <p class="tier-desc">Built for co-founders, roommates, or home + office setups.</p>
+          <ul class="tier-features">
+            <li>✓ 2× AeroSip Pro UV Bottles</li>
+            <li>✓ 2× Magnetic Fast-Charge Docks</li>
+            <li>✓ Shared Hydration Leaderboard</li>
+            <li>✓ Custom Laser Engraving on Both</li>
+            <li>✓ Priority Launch Batch Dispatch</li>
+          </ul>
+          <a href="#pricing" class="btn btn-outline full-width">Get Duo Pack</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section id="reviews" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">EARLY BETA TESTERS</span>
+        <h2>Trusted by night-owl builders.</h2>
+      </div>
+
+      <div class="reviews-grid">
+        <div class="card review-card">
+          <div class="stars">★★★★★</div>
+          <p>"I used to forget water for 6 hours straight during hackathon sprints. That subtle cyan glow on my desk actually saved me from daily headaches."</p>
+          <div class="reviewer">
+            <div class="avatar">AK</div>
+            <div>
+              <strong>Aarav Kulkarni</strong>
+              <span>Full-Stack Developer, Bengaluru</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card review-card">
+          <div class="stars">★★★★★</div>
+          <p>"The UV-C self-cleaning cap is black magic. Zero weird bottle smell even after leaving it in my college backpack over a long weekend."</p>
+          <div class="reviewer">
+            <div class="avatar">RS</div>
+            <div>
+              <strong>Riya Sharma</strong>
+              <span>Product Designer, Mumbai</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card review-card">
+          <div class="stars">★★★★★</div>
+          <p>"Looks like something straight out of a sci-fi film. Everyone in my studio asked what bottle it was on day one."</p>
+          <div class="reviewer">
+            <div class="avatar">DM</div>
+            <div>
+              <strong>Devansh Mehta</strong>
+              <span>AI Systems Engineer, Pune</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <a href="#" class="logo"><span class="logo-dot"></span>AERO<span>SIP</span></a>
+        <p>Intelligent hydration hardware crafted for creators, engineers, and deep thinkers.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#features">Technology</a>
+        <a href="#specs">Specs</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#reviews">Reviews</a>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 AeroSip Hardware Inc. All rights reserved.</span>
+        <span>Designed & Engineered by <strong>Nivesh Bhoir</strong> • Ascent Labs Internship</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Tiny Interactive Script for the Hero Bottle Demo -->
+  <script>
+    const pulseBtn = document.getElementById('pulseTrigger');
+    const collar = document.getElementById('ledCollar');
+    const halo = document.getElementById('haloRing');
+    const statusText = document.getElementById('hydrationStatus');
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    pulseBtn.addEventListener('click', () => {
+      collar.classList.add('active-pulse');
+      halo.classList.add('active-halo');
+      statusText.textContent = 'UV-C PURIFYING • SIP REMINDER!';
+      pulseBtn.textContent = '✨ Halo Activated!';
+
+      setTimeout(() => {
+        collar.classList.remove('active-pulse');
+        halo.classList.remove('active-halo');
+        statusText.textContent = '82% DAILY GOAL • 21°C';
+        pulseBtn.textContent = '⚡ Test Halo Ring';
+      }, 2800);
+    });
+
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>
